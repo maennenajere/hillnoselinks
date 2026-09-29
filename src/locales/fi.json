@@ -15,9 +15,7 @@
     "linkedin_description": "Ammatillinen profiilini",
     "github_description": "GitHub-sisältö",
     "beaky_description": "Raspberry Pi -pohjainen linnunpönttökamera + IoT-projekti",
-    "getInTouch_description": "Lähetä minulle sähköpostia",
-    "qr": "Luo QR-koodi",
-    "qr_description": "Yksityisyyttä kunnioittava QR-koodigeneraattori."
+    "getInTouch_description": "Lähetä minulle sähköpostia"
   },
   "contactForm": {
     "open": "Ota yhteyttä",
@@ -43,5 +41,15 @@
   "badge": {
     "label": "Status:",
     "text": "Ohjelmistokehittäjä - avoin sivuprojekteille ja yhteistyölle"
+  },
+  "seo": {
+    "notFound": {
+      "title": "Sivua ei löytynyt | Hillnose",
+      "description": "Tätä sivua ei ole olemassa."
+    }
+  },
+  "notFound": {
+    "message": "Täällä on aika tyhjää - sivua ei löytynyt.",
+    "back": "Takaisin etusivulle"
   }
 }

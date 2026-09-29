@@ -7,7 +7,9 @@ export function Avatars() {
             <Avatar className="h-24 w-24">
                 <AvatarImage
                     src={photo}
-                    alt="Profile photo"
+                    alt="Jere Mäennenä"
+                    width={96}
+                    height={96}
                     className="w-full h-full object-cover"
                     draggable={false}
                     onContextMenu={(e) => e.preventDefault()}

@@ -31,7 +31,6 @@ export default function Card() {
         { cardTitle: "", title: "LinkedIn", description: t("card.linkedin_description"), link: "https://linkedin.com/in/jeremaennena", id: "linkedin" },
         { cardTitle: "", title: "GitHub", description: t("card.github_description"), link: "https://github.com/maennenajere", id: "github" },
         { cardTitle: t("card.projects"), title: "Beaky", description: t("card.beaky_description"), link: "https://beaknet.eu/", id: "beaky" },
-        { cardTitle: "", title: t("card.qr"), description: t("card.qr_description"), link: "https://hillnose.xyz/qr", id: "qr" },
         { cardTitle: t("card.contact"), title: t("contactForm.open"), description: t("contactForm.open_description"), action: "contact", id: "contact" },
         { cardTitle: "", title: "Telegram", description: "Direct message", link: "https://t.me/maeennenae", id: "telegram" },
     ];

@@ -15,9 +15,7 @@
     "linkedin_description": "Connect with my professional profile",
     "github_description": "Work on GitHub",
     "beaky_description": "A Raspberry Pi–powered birdhouse camera + IoT project",
-    "getInTouch_description": "Send me an email",
-    "qr": "Generate QR Code",
-    "qr_description": "Privacy-first QR code generator, with instant PNG and SVG exports."
+    "getInTouch_description": "Send me an email"
   },
   "contactForm": {
     "open": "Get in Touch",
@@ -43,5 +41,15 @@
   "badge": {
     "label": "Status:",
     "text": "Software Developer - open to side projects and collaborations"
+  },
+  "seo": {
+    "notFound": {
+      "title": "Page not found | Hillnose",
+      "description": "This page does not exist."
+    }
+  },
+  "notFound": {
+    "message": "Quite empty here - page not found.",
+    "back": "Back to home"
   }
 }

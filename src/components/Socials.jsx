@@ -6,7 +6,7 @@ const links = [
 	{ href: 'https://www.linkedin.com/in/jeremaennena/', label: 'LinkedIn', eventName: 'linkedin', Icon: Linkedin },
 	{ href: 'https://github.com/maennenajere', label: 'GitHub', eventName: 'github', Icon: Github },
 	{ href: 'https://t.me/maeennenae', label: 'Telegram', eventName: 'telegram', Icon: Send },
-	{ href: 'mailto:contact@hillnose.xyz', label: 'Email', eventName: 'email', Icon: Mail },
+	{ href: 'mailto:info@jeremaennena.dev', label: 'Email', eventName: 'email', Icon: Mail },
 ]
 
 const Socials = () => {

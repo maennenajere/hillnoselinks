@@ -5,11 +5,9 @@ import Socials from './components/Socials.jsx'
 import Footer from './components/Footer.jsx'
 import LanguageToggle from './components/LanguageToggle.jsx'
 import Badge from './components/Badge.jsx'
-import { useTranslation } from 'react-i18next'
 import Snowfall from 'react-snowfall'
 
 export default function App() {
-    const { t } = useTranslation()
     const showSnowflakes = false
     return (
         <div className="relative min-h-dvh bg-app-background">
