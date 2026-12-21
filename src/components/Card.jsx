@@ -1,5 +1,6 @@
-import React, { useRef, useState } from "react";
+import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { playClick } from "@/lib/sound.js";
 import ContactForm from "@/components/ContactForm.jsx";
 import {
     Dialog,
@@ -12,13 +13,7 @@ import {
 
 export default function Card() {
     const { t } = useTranslation();
-    const audioRef = useRef(new Audio("/sound/pop.mp3"));
     const [isContactOpen, setContactOpen] = useState(false);
-
-    const click = () => {
-        audioRef.current.currentTime = 0;
-        audioRef.current.play();
-    };
 
     const handleSuccess = () => {
         setTimeout(() => {
@@ -61,7 +56,7 @@ export default function Card() {
                             <Dialog key={title} open={isContactOpen} onOpenChange={setContactOpen}>
                                 <DialogTrigger asChild>
                                     <div
-                                        onClick={click}
+                                        onClick={playClick}
                                         className="cursor-pointer"
                                         data-umami-event="contact-dialog-open"
                                     >
@@ -89,7 +84,7 @@ export default function Card() {
                             target="_blank"
                             rel="noopener noreferrer"
                             className="block"
-                            onClick={click}
+                            onClick={playClick}
                             data-umami-event={`${id}-link`}
                         >
                             {content}
